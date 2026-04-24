@@ -118,17 +118,17 @@
 <h2 align="center">📈 GitHub Statistics</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=YOUR_USERNAME&include_all_commits=true&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=BB9AF7" height="180em" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&stroke=7AA2F7&ring=7AA2F7&fire=BB9AF7&currStreakLabel=BB9AF7" height="180em" alt="Streak Stats"/>
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=christveuster&include_all_commits=true&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=BB9AF7" height="180em" alt="GitHub Stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=christveuster&theme=tokyonight&hide_border=true&background=0D1117&stroke=7AA2F7&ring=7AA2F7&fire=BB9AF7&currStreakLabel=BB9AF7" height="180em" alt="Streak Stats"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=FFFFFF" height="180em" alt="Top Languages"/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=FFFFFF" height="180em" alt="Activity Graph"/>
+  <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=christveuster&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&text_color=FFFFFF" height="180em" alt="Top Languages"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=christveuster&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=FFFFFF" height="180em" alt="Activity Graph"/>
 </div>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=christveuster&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="Trophies"/>
 </div>
 
 <br>
