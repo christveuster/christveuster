@@ -36,7 +36,7 @@
 <h2 align="center">🙋 About Me</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9ECE6AFF&center=true&vCenter=true&random=false&width=500&lines=Fresh+CS+student+just+starting+the+journey+%F0%9F%8C%B1;Curious+about+data%2C+code%2C+and+everything+in+between+%F0%9F%94%8D;Building+foundations+one+commit+at+a+time+%F0%9F%9B%A0%EF%B8%8F;Aspiring+Data+Scientist+%2F+Engineer+%F0%9F%A4%96" alt="About me Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9ECE6AFF&center=true&vCenter=true&random=false&width=500&lines=+Fresh+CS+student+just+starting+the+journey+%F0%9F%8C%B1;+Curious+about+data%2C+code%2C+and+everything+in+between+%F0%9F%94%8D;+Building+foundations+one+commit+at+a+time+%F0%9F%9B%A0%EF%B8%8F;+Aspiring+Data+Scientist+%2F+Engineer+%F0%9F%A4%96" alt="About me Typing SVG" />
 </p>
 
 ```
